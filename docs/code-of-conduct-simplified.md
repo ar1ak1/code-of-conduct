@@ -89,7 +89,7 @@ https://ar1ak1.github.io/code-of-conduct/
 再利用の際には、文書の一部または全文を含むことを明記し、次の出典を記載してください：
 
 ---
-出典：https://github.com/ar1ak1/code-of-conduct/  
-著作：ariaki（ariakira[at]gmail.com）  
-ライセンス：CC BY 4.0  
+出典：https://github.com/ar1ak1/code-of-conduct/
+著作：ariaki（ariakira[at]gmail.com）
+ライセンス：CC BY 4.0
 ※迷惑メール対策のため「@」を「[at]」に置き換えています。送信時はご注意ください。
